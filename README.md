@@ -71,8 +71,8 @@ Python for data analytics · Data visualization · Machine learning · AI applic
 
 <div align="center">
 
-<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&bg_color=0B1F33&title_color=5FC4C0&text_color=E8E4DC&icon_color=5FC4C0" />
-<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=YOUR-USERNAME&hide_border=true&background=0B1F33&ring=5FC4C0&fire=5FC4C0&currStreakLabel=5FC4C0&sideLabels=E8E4DC&currStreakNum=E8E4DC&sideNums=E8E4DC&dates=9FB3C1" />
+<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=tehreembintsagheer&show_icons=true&hide_border=true&bg_color=0B1F33&title_color=5FC4C0&text_color=E8E4DC&icon_color=5FC4C0" />
+<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=tehreembintsagheer&hide_border=true&background=0B1F33&ring=5FC4C0&fire=5FC4C0&currStreakLabel=5FC4C0&sideLabels=E8E4DC&currStreakNum=E8E4DC&sideNums=E8E4DC&dates=9FB3C1" />
 
 </div>
 
