@@ -5,7 +5,8 @@
 **Geophysicist | Trainee Geophysicist | Exploring Data Analytics & AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F33?style=for-the-badge)](https://www.linkedin.com/in/tehreem-bint-sagheer-847443203)
-[![Email](https://img.shields.io/badge/Email-1F6F78?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![Email](https://img.shields.io/badge/Gmail-1F6F78?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tehreembintsagheer@gmail.com)
+[![Outlook](https://img.shields.io/badge/Outlook-5B6B7A?style=for-the-badge)](mailto:tehreem_bint_sagheer_2002@outlook.com)
 
 </div>
 
